@@ -1,0 +1,47 @@
+/*Selector tipo etiqueta*/
+body{
+    background-color: aquamarine;
+    color: azure;
+}
+header{
+    background-color: cadetblue;
+    color: bisque;
+    border: 5px rebeccapurple solid;
+}
+
+
+nav{
+    background-color: white;
+    color: aqua;
+    border: 10px cornflowerblue dashed;
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+/*selector tipo clase es css se inicia con "."*/
+.fondo{
+    background-color: green;
+    color: white;
+}
+#fondo{
+    background-color: pink;
+    color: black;
+}
+
+table,tr,td{
+    border: 1px black solid;
+    border-collapse: collapse;
+}
+
+table{
+    width: 100%;
+}
+td{
+    width: 33.33%;
+}
+/*los td que estan dentro de las cuatro-columnas*/
+.cuatro-columnas td{
+    width: 25%;
+    border: 2px red solid;
+}
